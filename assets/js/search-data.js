@@ -30,9 +30,9 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/research/";
           },
-        },{id: "nav-teaching",
-          title: "Teaching",
-          description: "Courses taught by Shima",
+        },{id: "nav-teaching-amp-mentoring",
+          title: "Teaching &amp; Mentoring",
+          description: "Courses and student team advising by Dr. Shima Nazari",
           section: "Navigation",
           handler: () => {
             window.location.href = "/teaching/";
