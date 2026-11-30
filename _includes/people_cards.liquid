@@ -1,69 +1,63 @@
-<div class="col-12 col-md-6 mb-4">
-  <a href="{{ person.url }}" class="text-decoration-none text-body">
-    <div class="card h-100 d-flex flex-row align-items-center">
-      
-      <!-- thumbnail -->
-      <div class="flex-shrink-0" style="width: 120px;">
-        {% include figure.liquid
-           path=person.image
-           class="img-fluid"
-           sizes="120px" %}
-      </div>
-      
-      <!-- body -->
-      <div class="card-body">
-        <h5 class="card-title">{{ person.title }}</h5>
-        
-        {%- if person.description -%}
-          <p class="card-text text-muted mb-2">{{ person.description }}</p>
-        {%- endif -%}
-        
-        <div class="d-flex align-items-center gap-5 fs-1">
-
-          {%- if person.email -%}
-            <a href="mailto:{{ person.email }}" aria-label="Email" class="me-3">
-              <i class="ti ti-mail" style="font-size: 1.5rem;"></i>
-            </a>
-          {%- endif -%}
-
-          {% if person.website_url %}
-            <a href="{{ person.website_url }}" target="_blank" rel="noopener" aria-label="Website" class="me-3">
-              <i class="ti ti-world" style="font-size: 1.5rem;"></i>
-            </a>
-          {% endif %}
-          
-          {%- if person.phone -%}
-            <a href="tel:{{ person.phone }}" aria-label="Phone" class="me-3">
-              <i class="ti ti-phone" style="font-size: 1.5rem;"></i>
-            </a>
-          {%- endif -%}
-
-          {%- if person.li_username -%}
-            <a href="https://linkedin.com/in/{{ person.li_username }}" aria-label="linkedin" class="me-3">
-              <i class="ti ti-brand-linkedin" style="font-size: 1.5rem;"></i>
-            </a>
-          {%- endif -%}
-
-          {%- if person.scholar_userid -%}
-            <a href="https://scholar.google.com/citations?user={{ person.scholar_userid }}" aria-label="Google Scholar" class="me-3">
-              <i class="ai ai-google-scholar" style="font-size: 1.5rem;"></i>
-            </a>
-          {%- endif -%}
-          
-          {%- if person.orcid_id -%}
-            <a href="https://orcid.org/{{ person.orcid_id }}" aria-label="ORCID" class="me-3">
-              <i class="ai ai-orcid" style="font-size: 1.5rem;"></i>
-            </a>
-          {%- endif -%}
-          
-          {%- if person.gh_username -%}
-            <a href="https://github.com/{{ person.gh_username }}" aria-label="GitHub" class="me-3">
-              <i class="ti ti-brand-github" style="font-size: 1.5rem;"></i>
-            </a>
-          {%- endif -%}
-          
-        </div>
-      </div>
+{% assign person = include.person %}
+<article class="person-card">
+  <a class="person-card-profile" href="{{ person.url | relative_url }}">
+    <div class="person-portrait">
+      {% if person.image %}
+        {% include figure.liquid path=person.image class="person-portrait-image" alt="" sizes="(min-width: 576px) 160px, 120px" loading="lazy" %}
+      {% else %}
+        <span class="person-portrait-placeholder" aria-hidden="true"><i class="ti ti-user"></i></span>
+      {% endif %}
+    </div>
+    <div class="person-card-copy">
+      <h3>{{ person.title }}</h3>
+      {% if person.description %}<p>{{ person.description }}</p>{% endif %}
+      <span class="person-profile-label">View profile</span>
     </div>
   </a>
-</div>
+  {% if person.email or person.website_url or person.phone or person.li_username or person.scholar_userid or person.orcid_id or person.gh_username %}
+    <div class="person-card-links">
+      {%- if person.email -%}
+        <a href="mailto:{{ person.email }}" aria-label="Email {{ person.title | escape }}" title="Email">
+          <i class="ti ti-mail" aria-hidden="true"></i>
+        </a>
+      {%- endif -%}
+
+      {% if person.website_url %}
+        <a href="{{ person.website_url }}" target="_blank" rel="noopener" aria-label="Website for {{ person.title | escape }}" title="Website">
+          <i class="ti ti-world" aria-hidden="true"></i>
+        </a>
+      {% endif %}
+
+      {%- if person.phone -%}
+        <a href="tel:{{ person.phone }}" aria-label="Call {{ person.title | escape }}" title="Phone">
+          <i class="ti ti-phone" aria-hidden="true"></i>
+        </a>
+      {%- endif -%}
+
+      {%- if person.li_username -%}
+        <a href="https://linkedin.com/in/{{ person.li_username }}" aria-label="LinkedIn for {{ person.title | escape }}" title="LinkedIn">
+          <i class="ti ti-brand-linkedin" aria-hidden="true"></i>
+        </a>
+      {%- endif -%}
+
+      {%- if person.scholar_userid -%}
+        <a href="https://scholar.google.com/citations?user={{ person.scholar_userid }}" aria-label="Google Scholar for {{ person.title | escape }}" title="Google Scholar">
+          <i class="ai ai-google-scholar" aria-hidden="true"></i>
+        </a>
+      {%- endif -%}
+
+      {%- if person.orcid_id -%}
+        <a href="https://orcid.org/{{ person.orcid_id }}" aria-label="ORCID for {{ person.title | escape }}" title="ORCID">
+          <i class="ai ai-orcid" aria-hidden="true"></i>
+        </a>
+      {%- endif -%}
+
+      {%- if person.gh_username -%}
+        <a href="https://github.com/{{ person.gh_username }}" aria-label="GitHub for {{ person.title | escape }}" title="GitHub">
+          <i class="ti ti-brand-github" aria-hidden="true"></i>
+        </a>
+      {%- endif -%}
+
+    </div>
+  {% endif %}
+</article>

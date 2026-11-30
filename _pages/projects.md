@@ -2,7 +2,7 @@
 layout: page
 title: Research
 permalink: /research/
-description: The CORE Lab develops methods for modeling, control, and decision-making for autonomous vehicles, electrified machinery, and charging infrastructure.
+description: We develop methods for modeling, control, and decision-making for autonomous vehicles, electrified machinery, and charging infrastructure.
 nav: true
 nav_order: 3
 display_categories: ['Focus Areas', 'Experimental Platforms']

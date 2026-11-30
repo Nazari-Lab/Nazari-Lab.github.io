@@ -11,10 +11,10 @@ li_username: shima-nazari-2a345552
 ---
 **She/her/hers**
 
-- Professor Shima Nazari is the Principal Investigator (PI) of the CORE Lab at UC Davis, leading cutting-edge research in autonomous systems, control, and optimization.
+- Professor Shima Nazari is our Principal Investigator (PI) at UC Davis, leading cutting-edge research in autonomous systems, control, and optimization.
 - Her work spans game theory-based decision-making, model predictive control (MPC), and data-driven optimization techniques for intelligent transportation and robotic systems.
 - As an expert in vehicle automation, powertrain hybridization, and multi-agent coordination, Professor Nazari's research integrates control theory, artificial intelligence, and real-time computing to develop advanced algorithms for autonomous vehicles and sustainable mobility solutions. She also oversees the Davis Autonomous Race Car (DARC) project, fostering interdisciplinary collaboration between Mechanical & Aerospace Engineering and Computer Science.
-- Through her leadership, the CORE Lab continues to push the boundaries of control, robotics, and electrification, driving innovation in future transportation technologies.
+- Through her leadership, we continue to push the boundaries of control, robotics, and electrification, driving innovation in future transportation technologies.
 
 ## Student Team Advising
 

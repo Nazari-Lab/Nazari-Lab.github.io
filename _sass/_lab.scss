@@ -171,6 +171,104 @@ footer.sticky-bottom {
 }
 .research-projects section { margin-bottom: 3.5rem; }
 .research-projects h2.category { padding-bottom: 1rem; margin-bottom: 1.5rem; }
+.people-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-bottom: 3rem;
+  a {
+    padding: 0.55rem 1rem;
+    border: 1px solid var(--lab-border);
+    border-radius: 2rem;
+    background: var(--lab-surface);
+    color: var(--global-text-color);
+    font-size: 0.9375rem;
+    font-weight: 500;
+    &:hover { border-color: var(--global-theme-color); text-decoration: none; }
+  }
+}
+.people-section {
+  margin-bottom: 3.5rem;
+  > h2 { padding-bottom: 0.85rem; margin-bottom: 1.5rem; border-bottom: 1px solid var(--lab-border); }
+}
+.people-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+.person-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--global-card-bg-color);
+  border: 1px solid var(--lab-border);
+  border-top: 3px solid var(--global-brand-accent);
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 18px rgba(2, 40, 81, 0.04);
+  transition: box-shadow 160ms ease, border-color 160ms ease;
+  &:hover { box-shadow: 0 8px 24px rgba(2, 40, 81, 0.1); }
+  &:focus-within { border-color: var(--global-brand-accent); }
+}
+.person-card-profile {
+  display: grid;
+  grid-template-columns: 160px minmax(0, 1fr);
+  gap: 1.5rem;
+  padding: 1.5rem;
+  flex: 1;
+  color: var(--global-text-color);
+  border-radius: 0.5rem;
+  &:hover { color: var(--global-text-color); text-decoration: none; }
+  &:hover .person-profile-label { text-decoration: underline; text-underline-offset: 0.25em; }
+}
+.person-portrait {
+  align-self: start;
+  border-radius: 0.4rem;
+  overflow: hidden;
+  background: var(--lab-surface);
+  figure { margin: 0; }
+  .person-portrait-image { display: block; width: 100%; height: auto; aspect-ratio: 26 / 29; object-fit: cover; object-position: center 30%; }
+}
+.person-portrait-placeholder { display: grid; place-items: center; aspect-ratio: 26 / 29; font-size: 3rem; }
+.person-card-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  min-width: 0;
+  h3 { font-size: 1.35rem; line-height: 1.3; margin: 0 0 0.75rem; overflow-wrap: anywhere; }
+  p { color: var(--lab-muted); font-size: 1rem; line-height: 1.55; margin-bottom: 1rem; }
+}
+.person-profile-label { margin-top: auto; color: var(--global-theme-color); font-size: 0.875rem; font-weight: 500; }
+.person-card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.85rem 1.5rem;
+  border-top: 1px solid var(--lab-border);
+  a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--lab-border);
+    border-radius: 50%;
+    background: var(--lab-surface);
+    color: var(--global-text-color);
+    i { color: inherit; font-size: 1.3rem; }
+    &:hover { background: #022851; color: #fff; border-color: #022851; text-decoration: none; }
+  }
+}
+@media (max-width: 991px) {
+  .people-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 575px) {
+  .person-card-profile { grid-template-columns: 120px minmax(0, 1fr); gap: 1rem; padding: 1rem; }
+  .person-card-copy h3 { font-size: 1.2rem; }
+  .person-card-copy p { font-size: 0.9375rem; }
+  .person-card-links { padding: 0.85rem 1rem; }
+}
+@media (max-width: 359px) {
+  .person-card-profile { grid-template-columns: 96px minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .person-card { transition: none; }
+}
 // Diagrams should retain their proportions and not enlarge beyond their source.
 .post article img.technical-figure { display: block; width: auto; max-width: 100%; height: auto; margin: 1.75rem auto 0; background: #fff; }
 .post article img.technical-figure-wide { width: 100%; max-width: 960px; }

@@ -1,20 +1,35 @@
 ---
 layout: default
 ---
-<div class="container my-5">
-  <h1 class="mb-4">{{ page.title }}</h1>
+<div class="people-page">
+  <header class="post-header">
+    <p class="eyebrow">Our community</p>
+    <h1>{{ page.title }}</h1>
+    <p class="post-description">Meet the people behind our research in control, robotics, and electrification.</p>
+  </header>
 
   {% assign persons = site.pages | where:"layout","person" | sort:"title" %}
+
+  <nav class="people-categories" aria-label="People categories">
+    {% for cat in page.categories_order %}
+      {% assign group = persons | where: "category", cat %}
+      {% if group.size > 0 %}
+        <a href="#people-{{ cat | slugify }}">{{ cat | replace: 'PostDocs', 'Postdoctoral researchers' | replace: 'Undergrads', 'Undergraduate students' }}</a>
+      {% endif %}
+    {% endfor %}
+  </nav>
 
   {% for cat in page.categories_order %}
     {% assign group = persons | where:"category", cat %}
     {% if group.size > 0 %}
-      <h2 class="mt-5">{{ cat }}</h2>
-      <div class="row">
-        {% for person in group %}
-          {% include people_cards.liquid person=person %}
-        {% endfor %}
-      </div>
+      <section class="people-section" aria-labelledby="people-{{ cat | slugify }}">
+        <h2 id="people-{{ cat | slugify }}">{{ cat | replace: 'PostDocs', 'Postdoctoral researchers' | replace: 'Undergrads', 'Undergraduate students' }}</h2>
+        <div class="people-grid">
+          {% for person in group %}
+            {% include people_cards.liquid person=person %}
+          {% endfor %}
+        </div>
+      </section>
     {% endif %}
   {% endfor %}
 </div>

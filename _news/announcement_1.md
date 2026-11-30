@@ -6,7 +6,7 @@ inline: false
 related_posts: false
 ---
 
-A regional event on control systems featuring talks and posters from CORE Lab members.
+A regional event on control systems featuring talks and posters from our team.
 
 ---
 
@@ -16,7 +16,7 @@ The 7th NorCal Control Workshop will be held in April 2025 at UC Davis. This ann
 - Professor Shima Nazari
 - [Professor Matthew J. Ellis](https://che.engineering.ucdavis.edu/directory/matt-ellis)
 
-**CORE Lab Contributions:**
+**Our Contributions:**
 - Abhigyan Majumdar will give a talk
 - Mahdis Rabbani, Mohammad Abtahi, Armin Abdolmohammadi, and Merdian Haas will present posters.
 

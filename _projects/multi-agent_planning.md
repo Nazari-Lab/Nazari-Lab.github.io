@@ -20,4 +20,4 @@ In a dynamic game, each agent’s decisions change the state that all agents use
 
 A best-response map describes how one agent adjusts its strategy in response to another agent’s choices. We study when agents can use these maps to reach an equilibrium and how errors in a learned response model affect the solution. {% cite rabbani2026nash %}
 
-Learn about the lab’s [Davis Autonomous Race Car]({{ '/projects/F1Tenth_Racer/' | relative_url }}), a physical platform for autonomy research.
+Learn about our [Davis Autonomous Race Car]({{ '/projects/F1Tenth_Racer/' | relative_url }}), a physical platform for autonomy research.

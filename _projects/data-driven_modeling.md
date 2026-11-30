@@ -24,4 +24,4 @@ We developed a method that uses a preview of the road grade to adjust the contro
 
 {% include figure.liquid path="assets/img/research/at-mpc.png" alt="Workflow showing how offline optimization informs online tuning of an ecological cruise controller" class="technical-figure technical-figure-small rounded" width="500" height="369" avoid_scaling=true zoomable=true caption="Offline optimization and online control for ecological cruise control." %}
 
-Explore the lab’s [Quanser QCar 2]({{ '/projects/Connected_Autonomous_Vehicles/' | relative_url }}) and [Davis Autonomous Race Car]({{ '/projects/F1Tenth_Racer/' | relative_url }}) platforms.
+Explore our [Quanser QCar 2]({{ '/projects/Connected_Autonomous_Vehicles/' | relative_url }}) and [Davis Autonomous Race Car]({{ '/projects/F1Tenth_Racer/' | relative_url }}) platforms.
