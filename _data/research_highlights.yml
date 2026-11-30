@@ -1,0 +1,15 @@
+- title: Autonomous systems
+  description: Learning models and planning decisions for vehicles that sense, predict, and act.
+  image: /assets/img/lab/shima-nazari-working.png
+  alt: Lab members examining sensors and electronics on an autonomous race car
+  url: /projects/data-driven_modeling/
+- title: Electrified machines
+  description: Bringing automation and energy-aware control to off-road machinery.
+  image: /assets/img/research/wheel-loader-1-14.jpg
+  alt: Scaled wheel loader carrying rocks outdoors
+  url: /projects/off-road-machinery/
+- title: Energy & charging
+  description: Planning mobile fast charging to support electric vehicle fleets.
+  image: /assets/img/lab/ev-charger.png
+  alt: Shima Nazari discussing a mobile electric vehicle charger in the workshop
+  url: /projects/sustainable_energy_systems/

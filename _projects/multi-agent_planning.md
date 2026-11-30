@@ -3,6 +3,8 @@ layout: page
 title: Multi-Agent Planning & Game Theory
 description: Plan and make decisions when other autonomous agents can react.
 img: assets/img/research/f1tenth hands-on1.jpg
+card_title: Multi-agent planning
+card_img: assets/img/lab/erik-james.jpg
 category: Focus Areas
 importance: 3
 related_publications: true

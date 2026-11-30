@@ -3,6 +3,8 @@ layout: page
 title: Vehicle Electrification & Energy Management
 description: Design powertrains and control how on-road vehicles use and recover energy.
 img: assets/img/publication_preview/nazari2024powertrain_preview.png
+card_title: Vehicle electrification
+card_img: assets/img/advising/ecocar-lyriq-moving.jpg
 category: Focus Areas
 importance: 4
 related_publications: true

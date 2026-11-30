@@ -3,6 +3,8 @@ layout: page
 title: Davis Autonomous Race Car (DARC)
 description: The lab’s F1TENTH platform for autonomous driving and racing.
 img: assets/img/research/f1tenth hands-on2.png
+card_title: Autonomous race car
+card_img: assets/img/lab/shima-nazari-working.png
 category: Experimental Platforms
 importance: 1
 ---

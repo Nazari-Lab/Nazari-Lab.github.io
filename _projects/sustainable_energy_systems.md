@@ -2,6 +2,7 @@
 layout: page
 title: Mobile EV Charging
 description: Plan where and how to deploy mobile fast chargers for electric vehicle fleets.
+card_img: assets/img/lab/ev-charger.png
 category: Focus Areas
 importance: 5
 related_publications: true

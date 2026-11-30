@@ -3,6 +3,7 @@ layout: page
 title: Speedgoat Hardware-in-the-Loop
 description: A real-time test bench for electric powertrain controls.
 img: assets/img/research/speedgoat-hil.jpg
+card_title: Hardware-in-the-loop
 category: Experimental Platforms
 importance: 4
 related_publications: true

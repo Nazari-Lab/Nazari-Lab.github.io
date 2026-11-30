@@ -3,6 +3,8 @@ layout: page
 title: Off-Road Machinery Automation & Electrification
 description: Excavation, motion planning, and battery-aware control for heavy equipment.
 img: assets/img/research/offroad FlowDiagram.png
+card_title: Off-road automation
+card_img: assets/img/research/wheel-loader-1-14.jpg
 category: Focus Areas
 importance: 1
 related_publications: true

@@ -1,0 +1,15 @@
+<a class="research-card" href="{{ project.url | relative_url }}">
+  {% assign card_image = project.card_img | default: project.img %}
+  {% if card_image %}
+    {% assign card_alt = project.card_alt | default: project.title | escape %}
+    {% assign card_image_class = 'research-card-image' %}
+    {% if project.card_diagram %}{% assign card_image_class = 'research-card-image research-card-diagram' %}{% endif %}
+    {% include figure.liquid path=card_image alt=card_alt class=card_image_class loading="lazy" sizes="(min-width: 1200px) 380px, (min-width: 768px) 45vw, 95vw" %}
+  {% else %}
+    <div class="research-card-placeholder" aria-hidden="true">
+      <svg viewBox="0 0 320 180" fill="none"><path d="M30 130h260M65 115l25-48h110l35 48M95 67l18-25h64l23 25M80 115h140"/><circle cx="100" cy="120" r="18"/><circle cx="210" cy="120" r="18"/><path d="M135 75v30m20-30v30m20-30v30M235 55a35 35 0 0 1 25 30m-20-45a50 50 0 0 1 35 45"/></svg>
+      <span>Experimental platform</span>
+    </div>
+  {% endif %}
+  <div class="research-card-body"><h3>{{ project.card_title | default: project.title }}</h3><p>{{ project.description }}</p><span class="card-label">{% if project.category == 'Experimental Platforms' %}Explore platform{% else %}Explore research{% endif %}</span></div>
+</a>
