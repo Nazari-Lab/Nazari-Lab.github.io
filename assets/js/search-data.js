@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-research",
           title: "Research",
-          description: "The CORE Lab develops methods for modeling, control, and decision-making for autonomous vehicles, electrified machinery, and charging infrastructure.",
+          description: "We develop methods for modeling, control, and decision-making for autonomous vehicles, electrified machinery, and charging infrastructure.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/research/";
@@ -386,7 +386,7 @@ ninja.data = [{
               window.location.href = "/news/announcement_1/";
             },},{id: "projects-quanser-qcar-2",
           title: 'Quanser QCar 2',
-          description: "A 1:10-scale self-driving vehicle in the lab’s Self-Driving Car Studio.",
+          description: "A 1:10-scale self-driving vehicle in our Self-Driving Car Studio.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/Connected_Autonomous_Vehicles/";
             },},{id: "projects-scaled-wheel-loaders",
@@ -396,7 +396,7 @@ ninja.data = [{
               window.location.href = "/projects/Electric_Wheelloader/";
             },},{id: "projects-davis-autonomous-race-car-darc",
           title: 'Davis Autonomous Race Car (DARC)',
-          description: "The lab’s F1TENTH platform for autonomous driving and racing.",
+          description: "Our F1TENTH platform for autonomous driving and racing.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/F1Tenth_Racer/";
             },},{id: "projects-data-driven-modeling-amp-vehicle-control",
