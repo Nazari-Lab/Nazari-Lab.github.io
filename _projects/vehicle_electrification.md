@@ -10,6 +10,8 @@ related_publications: true
 
 We study how the design and control of electrified powertrains work together to determine vehicle efficiency. Our on-road work includes sizing electric motors in hybrid cars and controlling regenerative braking in electric vehicles.
 
+The regenerative braking and predictive thermal derating studies below are associated with Dr. Nazari's former role as one of the faculty advisors to UC Davis EcoCAR. Learn more about her [EcoCAR advising and the student team]({{ '/teaching/#uc-davis-ecocar' | relative_url }}).
+
 ## Hybrid powertrains for autonomous vehicles
 
 An autonomous vehicle can smooth its speed to reduce energy losses, which can change how much it benefits from a larger electric motor. We compared motor sizes using urban driving profiles for human-driven and autonomous vehicles in mixed traffic. In the scenarios studied, autonomous vehicles achieved similar fuel-economy gains with a smaller motor. {% cite nazari2024powertrain %}

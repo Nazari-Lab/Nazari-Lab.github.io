@@ -16,6 +16,10 @@ li_username: shima-nazari-2a345552
 - As an expert in vehicle automation, powertrain hybridization, and multi-agent coordination, Professor Nazari's research integrates control theory, artificial intelligence, and real-time computing to develop advanced algorithms for autonomous vehicles and sustainable mobility solutions. She also oversees the Davis Autonomous Race Car (DARC) project, fostering interdisciplinary collaboration between Mechanical & Aerospace Engineering and Computer Science.
 - Through her leadership, the CORE Lab continues to push the boundaries of control, robotics, and electrification, driving innovation in future transportation technologies.
 
+## Student Team Advising
+
+Dr. Nazari is the faculty advisor to UC Davis Cyclone RoboSub and previously served as one of the faculty advisors to UC Davis EcoCAR. Learn more about her [student team advising and related research]({{ '/teaching/#student-team-advising' | relative_url }}).
+
 ## Education and Degree(s)
 - Ph.D. in Mechanical Engineering at University of Michigan College of Engineering
 - M.Sc. in Mechanical Engineering at University of Michigan - College of Engineering
