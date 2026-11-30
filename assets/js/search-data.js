@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-research",
           title: "Research",
-          description: "",
+          description: "The CORE Lab develops methods for modeling, control, and decision-making for autonomous vehicles, electrified machinery, and charging infrastructure.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/research/";
@@ -379,57 +379,54 @@ ninja.data = [{
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/the_godfather/";
-            },},{id: "news-a-long-announcement-with-details",
-          title: 'A long announcement with details',
-          description: "",
-          section: "News",handler: () => {
-              window.location.href = "/news/announcement_2/";
-            },},{id: "news-a-simple-inline-announcement-with-markdown-emoji-sparkles-smile",
-          title: 'A simple inline announcement with Markdown emoji! :sparkles: :smile:',
-          description: "",
-          section: "News",},{id: "news-the-7th-norcal-control-workshop-at-uc-davis",
+            },},{id: "news-the-7th-norcal-control-workshop-at-uc-davis",
           title: 'The 7th NorCal Control Workshop at UC Davis',
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/announcement_1/";
-            },},{id: "projects-connected-amp-autonomous-vehicles",
-          title: 'Connected &amp;amp; Autonomous Vehicles',
-          description: "",
+            },},{id: "projects-quanser-qcar-2",
+          title: 'Quanser QCar 2',
+          description: "A 1:10-scale self-driving vehicle in the lab’s Self-Driving Car Studio.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/Connected_Autonomous_Vehicles/";
-            },},{id: "projects-1-10th-scale-electric-wheelloader",
-          title: '1/10th Scale Electric Wheelloader',
-          description: "",
+            },},{id: "projects-scaled-wheel-loaders",
+          title: 'Scaled Wheel Loaders',
+          description: "A 1:14-scale testbed and a 1:5-scale platform in development.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/Electric_Wheelloader/";
-            },},{id: "projects-f1-tenth-autonomous-racer",
-          title: 'F1-Tenth Autonomous Racer',
-          description: "",
+            },},{id: "projects-davis-autonomous-race-car-darc",
+          title: 'Davis Autonomous Race Car (DARC)',
+          description: "The lab’s F1TENTH platform for autonomous driving and racing.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/F1Tenth_Racer/";
-            },},{id: "projects-data-driven-modeling",
-          title: 'Data-Driven Modeling',
-          description: "",
+            },},{id: "projects-data-driven-modeling-amp-vehicle-control",
+          title: 'Data-Driven Modeling &amp;amp; Vehicle Control',
+          description: "Learn models of nonlinear dynamics and use them for real-time control.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/data-driven_modeling/";
-            },},{id: "projects-multi-agent-planning",
-          title: 'Multi-agent Planning',
-          description: "",
+            },},{id: "projects-multi-agent-planning-amp-game-theory",
+          title: 'Multi-Agent Planning &amp;amp; Game Theory',
+          description: "Plan and make decisions when other autonomous agents can react.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/multi-agent_planning/";
-            },},{id: "projects-sustainable-energy-systems",
-          title: 'Sustainable Energy Systems',
-          description: "",
+            },},{id: "projects-off-road-machinery-automation-amp-electrification",
+          title: 'Off-Road Machinery Automation &amp;amp; Electrification',
+          description: "Excavation, motion planning, and battery-aware control for heavy equipment.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/off-road-machinery/";
+            },},{id: "projects-speedgoat-hardware-in-the-loop",
+          title: 'Speedgoat Hardware-in-the-Loop',
+          description: "A real-time test bench for electric powertrain controls.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/speedgoat-hil/";
+            },},{id: "projects-mobile-ev-charging",
+          title: 'Mobile EV Charging',
+          description: "Plan where and how to deploy mobile fast chargers for electric vehicle fleets.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/sustainable_energy_systems/";
-            },},{id: "projects-vehicle-control",
-          title: 'Vehicle Control',
-          description: "Modeling and control of vehicle dynamics",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/vehicle_control/";
-            },},{id: "projects-vehicle-electrification",
-          title: 'Vehicle Electrification',
-          description: "Optimal Sizing and Control for electrified vehicles",
+            },},{id: "projects-vehicle-electrification-amp-energy-management",
+          title: 'Vehicle Electrification &amp;amp; Energy Management',
+          description: "Design powertrains and control how on-road vehicles use and recover energy.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/vehicle_electrification/";
             },},{
