@@ -60,6 +60,19 @@ layout: default
     </section>
   {% endif %}
 
+  <section class="home-section sponsors-section" aria-labelledby="sponsors-title">
+    <h2 id="sponsors-title">Our sponsors</h2>
+    <ul class="sponsors-strip" role="list">
+      {% for sponsor in site.data.sponsors %}
+        <li class="sponsor">
+          <div class="sponsor-logo sponsor-logo-{{ sponsor.style }}">
+            <img src="{{ sponsor.image | relative_url }}" alt="{{ sponsor.name | escape }}" width="{{ sponsor.width }}" height="{{ sponsor.height }}" loading="lazy" decoding="async">
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+
   <section class="home-section campus-section" aria-labelledby="campus-title">
     <img src="{{ '/assets/ucd-assets/ucdavis-water-tower-0.jpg' | relative_url }}" alt="UC Davis water tower on campus" width="960" height="540" loading="lazy">
     <div class="campus-copy">

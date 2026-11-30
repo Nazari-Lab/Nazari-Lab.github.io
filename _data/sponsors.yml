@@ -1,0 +1,15 @@
+- name: Caltrans
+  image: /assets/img/sponsors/caltrans-logo.png
+  style: caltrans
+  width: 1280
+  height: 1024
+- name: CITRIS and the Banatao Institute
+  image: /assets/img/sponsors/citris-banatao-institute.png
+  style: citris
+  width: 1801
+  height: 1201
+- name: U.S. Department of Energy
+  image: /assets/img/sponsors/US-DOE-logo.png
+  style: doe
+  width: 2137
+  height: 708
