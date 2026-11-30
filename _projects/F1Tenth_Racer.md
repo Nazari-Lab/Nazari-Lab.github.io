@@ -1,33 +1,25 @@
 ---
 layout: page
-title: F1-Tenth Autonomous Racer
-description:
+title: Davis Autonomous Race Car (DARC)
+description: The lab’s F1TENTH platform for autonomous driving and racing.
 img: assets/img/research/f1tenth hands-on2.png
-importance: 1
 category: Experimental Platforms
-related_publications: true
+importance: 1
 ---
 
-The Davis Autonomous Race Car (DARC) is an innovative research platform at CORE Lab that integrates key autonomous vehicle frameworks across multiple disciplines. By combining fundamental concepts in perception, planning, control, vehicle dynamics, and real-time computing, the project has fostered a collaborative research effort between the Mechanical Aerospace Engineering and Computer Science Departments. Research teams have consistently expanded the car's capabilities, pushing the boundaries of autonomous vehicle technology through interdisciplinary innovation.
+The Davis Autonomous Race Car (DARC) is the CORE Lab’s F1TENTH research platform. It brings together perception, localization, motion planning, vehicle dynamics, and real-time control. Students from Mechanical and Aerospace Engineering and Computer Science have contributed to the platform.
 
-<div class="row justify-content-sm-center">
-    {% include figure.liquid loading="eager" path="assets/img/research/f1tenth architecture.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-</div>
-<div class="caption">
-    Software Architecture of our F1Tenth autonomous racing platform, the Davis Autonomous Race Car (DARC)
-</div>
+{% include figure.liquid path="assets/img/research/f1tenth architecture.png" alt="Diagram of the DARC software architecture" class="img-fluid rounded" caption="Software architecture of the Davis Autonomous Race Car." %}
 
-The vehicle currently drives autonomously using MPC control, and LIDAR for localization and motion planning. Current work is being done with incorporating sensor fusion using LIDAR and IMU readings with the use of an Extended Kalman Filter. By maintaining technical documentation of the software and hardware stack, the hope is that DARC will be used in live-testing more novel autonomous driving approaches.
+DARC uses lidar for localization and motion planning, and model predictive control to follow a trajectory. It provides a physical testbed for autonomous driving research.
 
-<div class="row justify-content-sm-center">
-    <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/research/f1tenth hands-on1.jpg" title="Students and DARC" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/research/f1tenth hands-on2.png" title="Students working on DARC" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    Pictures of our students ( <a href="https://nazari-lab.github.io/people/james/">James</a> (left) and <a href="https://nazari-lab.github.io/people/eric/">Eric</a> (right)) working on the Davis Autonomous Race Car (DARC)
+<div class="row">
+  <div class="col-sm-6">
+    {% include figure.liquid path="assets/img/research/f1tenth hands-on1.jpg" alt="Student working with the Davis Autonomous Race Car" class="img-fluid rounded" %}
+  </div>
+  <div class="col-sm-6">
+    {% include figure.liquid path="assets/img/research/f1tenth hands-on2.png" alt="CORE Lab students working on the F1TENTH platform" class="img-fluid rounded" %}
+  </div>
 </div>
 
+Explore [Multi-Agent Planning & Game Theory]({{ '/projects/multi-agent_planning/' | relative_url }}) and [Data-Driven Modeling & Vehicle Control]({{ '/projects/data-driven_modeling/' | relative_url }}).

@@ -50,6 +50,11 @@ table.table a {
   }
 }
 
+.post article p a {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
 .table-dark {
   background-color: transparent;
 
@@ -301,7 +306,7 @@ ul.task-list input[type="checkbox"] {
   .navbar-nav .nav-item.active>.nav-link {
     background-color: inherit;
     font-weight: bolder;
-    color: var(--global-theme-color);
+    color: var(--global-navbar-hover-color);
 
     &:hover {
       color: var(--global-navbar-hover-color);
@@ -339,7 +344,7 @@ ul.task-list input[type="checkbox"] {
 
       &:hover {
         i::before {
-          color: var(--global-navbar-theme-color);
+          color: var(--global-navbar-hover-color);
         }
       }
     }
@@ -490,7 +495,7 @@ footer.fixed-bottom {
     color: var(--global-footer-link-color);
 
     &:hover {
-      color: var(--global-theme-color);
+      color: var(--global-brand-accent);
       text-decoration: none;
     }
   }
@@ -692,6 +697,29 @@ footer.sticky-bottom {
     margin-top: 2rem;
     margin-bottom: 1rem;
     text-align: right;
+  }
+}
+
+.research-projects {
+  h2.category {
+    color: var(--global-text-color);
+    scroll-margin-top: 5rem;
+    text-align: left;
+  }
+
+  .card {
+    border-top: 3px solid var(--global-brand-accent);
+    overflow: hidden;
+
+    figure {
+      margin: 0;
+    }
+  }
+
+  .project-card-link:focus-visible {
+    outline: 2px solid var(--global-theme-color);
+    outline-offset: 3px;
+    border-radius: 0.25rem;
   }
 }
 

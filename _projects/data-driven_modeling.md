@@ -1,23 +1,25 @@
 ---
 layout: page
-title: Data-Driven Modeling
-description:
+title: Data-Driven Modeling & Vehicle Control
+description: Learn models of nonlinear dynamics and use them for real-time control.
 img: assets/img/research/gpk-concept.png
-importance: 3
 category: Focus Areas
-related_publications: false
+importance: 2
+related_publications: true
 ---
 
-## Probabilistic Koopman Operator Modeling
----
+How can we learn predictive models of vehicle motion from data and run them fast enough for real-time control? We develop models that capture nonlinear dynamics in forms that controllers can use, with applications in trajectory tracking and energy-efficient driving.
 
-The Koopman Operator theory is a powerful tool for obtaining approximate linear representation of complex nonlinear systems, allowing us to use the rich body of literature for linear system analysis and control on complex systems. We combine Koopman Operator theory with Gaussian Process Regression to develop non-parametric probabilistic system models that enable robust and reliable optimal control in uncertain environments. Gaussian Process observables lift the system to a higher dimensional space, where normally distributed observable functions evolve linearly under the Koopman Operator.
+## Koopman models for prediction and control
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/research/gpk-concept.png" title="Conceptual Sketch of Probabilistic Koopman Model" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    A conceptual sketch of the probabilistic Koopman linear model compared to the deterministic Koopman linear models obtained Extended Dynamic Mode Decomposition, Direct Encoding and similar algorithms.
-</div>
+Koopman methods transform measured states into additional variables whose evolution can be approximated with a linear model. We use Gaussian processes to learn these variables and represent prediction uncertainty. For vehicle trajectory tracking, we also use deep learning to build bilinear Koopman models in a coordinate frame defined by the road or reference path, then integrate them with model predictive control (MPC). {% cite majumdar2026koopman abtahi2026bilinear %}
+
+{% include figure.liquid path="assets/img/research/gpk-concept.png" alt="Diagram comparing deterministic Koopman predictions with probabilistic predictions that represent uncertainty" class="img-fluid rounded" caption="A probabilistic Koopman model represents uncertainty in its predictions." %}
+
+## Energy-efficient cruise control
+
+We developed a method that uses a preview of the road grade to adjust the controller’s objectives during a drive. A neural network learns from offline optimization to set these objectives in real time. The controller uses them to balance fuel economy and travel speed. {% cite abtahi2023automatic %}
+
+{% include figure.liquid path="assets/img/research/at-mpc.png" alt="Workflow showing how offline optimization informs online tuning of an ecological cruise controller" class="img-fluid rounded" caption="Offline optimization and online control for ecological cruise control." %}
+
+Explore the lab’s [Quanser QCar 2]({{ '/projects/Connected_Autonomous_Vehicles/' | relative_url }}) and [Davis Autonomous Race Car]({{ '/projects/F1Tenth_Racer/' | relative_url }}) platforms.

@@ -1,40 +1,29 @@
 ---
 layout: page
-title: Vehicle Electrification
-description: Optimal Sizing and Control for electrified vehicles
+title: Vehicle Electrification & Energy Management
+description: Design powertrains and control how on-road vehicles use and recover energy.
 img: assets/img/publication_preview/nazari2024powertrain_preview.png
-importance: 2
 category: Focus Areas
+importance: 4
 related_publications: true
 ---
 
-## Powertrain Hybridization for Autonomous Passenger Vehicles
----
+We study how the design and control of electrified powertrains work together to determine vehicle efficiency. Our on-road work includes sizing electric motors in hybrid cars and controlling regenerative braking in electric vehicles.
 
-> {% cite nazari2024powertrain %}
+## Hybrid powertrains for autonomous vehicles
 
-Today’s hybrid electric vehicles (HEVs) are designed with human drivers in mind; therefore, they may not be the optimal choice for future autonomous vehicles (AVs), which can precisely adjust their velocity profile to minimize energy loss. In this study, we analyze the required degree of hybridization for AVs versus human drivers from a fuel economy (FE) perspective by utilizing real-world urban driving profiles and creating equivalent AV drive cycles in a mixed autonomy car-following scenario. We solve the optimal energy management problem for HEVs with a range of motor sizes available on the automotive market, and demonstrate that while human drivers typically need a motor size of about 30 kW to maximize the benefits of hybridization, AVs can achieve comparable advantages with just a 12-kW motor. This increased efficiency from a smaller motor can be attributed to a more optimal torque request, enhancing gains from regenerative braking and improving engine efficiency. Furthermore, we explore the benefits of velocity smoothing for both traditional vehicles and HEVs, and examine various mechanisms that contribute to reducing fuel consumption (FC). Our findings indicate that velocity smoothing yields more significant benefits for HEVs with smaller motors compared to non-hybrid vehicles and HEVs with larger motors.
+An autonomous vehicle can smooth its speed to reduce energy losses, which can change how much it benefits from a larger electric motor. We compared motor sizes using urban driving profiles for human-driven and autonomous vehicles in mixed traffic. In the scenarios studied, autonomous vehicles achieved similar fuel-economy gains with a smaller motor. {% cite nazari2024powertrain %}
 
-<div class="row justify-content-sm-center">
-    <div class="col-sm-5 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/publication_preview/nazari2024powertrain_preview.png" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/research/nazari2024powertrain results1.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    Figures from {% cite nazari2024powertrain %} showing: (Left) Autonomy-aware powertrain hybridization concept sketch and (Right) Variation of changes in fuel consumption with varying electric motor size for different hybridization and autonomy cases.
-</div>
+{% include figure.liquid path="assets/img/research/nazari2024powertrain results1.jpg" alt="Plots comparing fuel consumption across hybrid motor sizes for human-driven and autonomous vehicles" class="img-fluid rounded" caption="Fuel consumption across motor sizes and driving scenarios." %}
 
-## Electrification of Off-Road Vehicles
----
+## Regenerative braking and wheel slip
 
-We study different challenges for electrification of off-road vehicles. Although significant development has been made to electrify on-road vehicles, for off-road vehicles, particularly heavy-duty construction machinery, progress has been slow. The wide range of usage, rough operating conditions, and harsh environments pose unique challenges to electrification. Large vehicles with high power demands require significant battery capacity and remote locations make charging difficult.  In this research we seek solutions to address various aspects of this problem.
+Regenerative braking recovers energy while a vehicle slows down. We developed a controller for a dual-motor, all-wheel-drive electric vehicle that regulates wheel slip at each axle and allocates braking torque between the motors and friction brakes. We evaluated the controller in simulated emergency braking and on an aggressive segment of a standard driving cycle. {% cite majumdar2024sliding %}
 
-<div class="d-flex justify-content-center">
-    {% include figure.liquid path="assets/img/research/offroad FlowDiagram.png" title="Powertrain Hybridization" width="500px" class="rounded z-depth-1" %}
-</div>
-<div class="caption">
-    Hybrid Powertrain concept for Offroad Construction Vehicles
-</div>
+{% include figure.liquid path="assets/img/research/majumdar2024sliding schematic.png" alt="Dual-motor electric vehicle schematic showing front and rear braking components" class="img-fluid rounded" caption="Dual-motor, all-wheel-drive electric vehicle used in the braking study." %}
+
+## Predictive thermal derating
+
+Electric drive units limit motor torque when components get too hot. We developed a model predictive controller that forecasts motor temperature and adjusts the torque limit as conditions change. We used our [Speedgoat hardware-in-the-loop platform]({{ '/projects/speedgoat-hil/' | relative_url }}) for this work. {% cite podowski2026derating %}
+
+See also [off-road machinery automation and electrification]({{ '/projects/off-road-machinery/' | relative_url }}).
